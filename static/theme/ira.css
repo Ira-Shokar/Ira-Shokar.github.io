@@ -27,12 +27,12 @@ html.dark .flow-text .fluid-text-large{color:#f8fafc!important;text-shadow:0 1px
 
 
 /* --- footer --- */
-.ira-footer{padding-top:5rem;padding-bottom:3rem}
+.ira-footer{padding-top:4rem;padding-bottom:3rem}
 .ira-eyebrow{display:flex;align-items:center;gap:1rem;margin:0 0 1.5rem;font-family:Inter,system-ui,sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#334155}
 html.dark .ira-eyebrow{color:#e2e8f0}
 .ira-eyebrow-line{display:inline-block;width:2.5rem;height:2px;background:#0d9488}
 html.dark .ira-eyebrow-line{background:#5eead4}
-.ira-contact-title{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(2.25rem,4vw,3rem);line-height:1.1;letter-spacing:-.01em;margin:0 0 2rem;color:#0f172a;text-wrap:balance}
+.ira-contact-title{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(2.25rem,4vw,3rem);line-height:1.05;letter-spacing:-.01em;margin:0 0 1.25rem;color:#0f172a;text-wrap:balance}
 html.dark .ira-contact-title{color:#f8fafc}
 .ira-contact-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2.5rem 6rem;align-items:start}
 .ira-contact-text{font-family:"Source Serif 4",Georgia,serif;font-size:1.2rem;line-height:1.65;margin:0 0 1.5rem;max-width:34rem;color:#334155}
@@ -42,12 +42,13 @@ html.dark .ira-contact-id{color:#94a3b8}
 .ira-contact-links{list-style:none;margin:0;padding:0}
 .ira-contact-links li{border-bottom:1px solid var(--rule)}
 .ira-contact-links a{display:flex;justify-content:space-between;align-items:center;padding:.95rem .2rem;font-family:Inter,system-ui,sans-serif;font-size:1.05rem;font-weight:500;color:#0f172a;text-decoration:none;transition:color .2s,padding .2s}
+.ira-contact-links li:first-child a{padding-top:.2rem}
 html.dark .ira-contact-links a{color:#f1f5f9}
 .ira-contact-links a span{font-size:.95rem;opacity:.7;transition:transform .2s}
 .ira-contact-links a:hover{color:#0d9488;padding-left:.5rem}
 html.dark .ira-contact-links a:hover{color:#5eead4}
 .ira-contact-links a:hover span{transform:translate(2px,-2px)}
-.ira-footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem 2rem;margin-top:4rem;padding-top:1.75rem;border-top:1px solid var(--rule);font-family:Inter,system-ui,sans-serif;font-size:.95rem;color:#475569}
+.ira-footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem 2rem;margin-top:3rem;padding-top:1.75rem;border-top:1px solid var(--rule);font-family:Inter,system-ui,sans-serif;font-size:.95rem;color:#475569}
 html.dark .ira-footer-bottom{color:#94a3b8}
 .ira-footer-bottom p{margin:0}
 .ira-credit{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
